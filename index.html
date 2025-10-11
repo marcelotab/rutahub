@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RutaHub – Tecnología que mueve tu carga</title>
+  <style>
+    /* Global styles */
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      line-height: 1.6;
+      color: #333;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    /* Header and navigation */
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      background: #ffffff;
+      border-bottom: 1px solid #e5e5e5;
+      padding: 10px 20px;
+      z-index: 100;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header .logo img {
+      height: 48px;
+    }
+
+    nav ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      gap: 20px;
+    }
+
+    nav a {
+      font-weight: bold;
+      color: #333333;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #f58634; /* orange highlight on hover */
+    }
+
+    /* Hero section */
+    .hero {
+      background: linear-gradient(90deg, #2d9cdb 0%, #56ccf2 100%);
+      color: #ffffff;
+      text-align: center;
+      padding: 120px 20px 160px;
+    }
+
+    .hero img {
+      max-width: 200px;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+    }
+
+    /* Sections */
+    section {
+      padding: 80px 20px;
+    }
+
+    .section-title {
+      font-size: 2rem;
+      margin-bottom: 30px;
+      text-align: center;
+    }
+
+    /* What we do section */
+    .features {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .feature {
+      background: #f5f5f5;
+      border-radius: 8px;
+      padding: 20px;
+      flex: 1 1 250px;
+      max-width: 320px;
+      text-align: center;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    }
+
+    .feature h3 {
+      margin-top: 0;
+      margin-bottom: 10px;
+      color: #2d9cdb;
+    }
+
+    /* About section */
+    .about {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .about .text {
+      flex: 1 1 50%;
+      min-width: 280px;
+    }
+
+    .about .image {
+      flex: 1 1 40%;
+      min-width: 280px;
+      text-align: center;
+    }
+
+    .about .image img {
+      max-width: 100%;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .about h2 {
+      margin-top: 0;
+    }
+
+    .about h3 {
+      margin-top: 30px;
+      color: #f58634;
+    }
+
+    /* Contact section */
+    .contact {
+      background: #f5f5f5;
+    }
+
+    .contact form {
+      max-width: 600px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .contact label {
+      font-weight: bold;
+    }
+
+    .contact input,
+    .contact textarea {
+      padding: 10px;
+      border: 1px solid #cccccc;
+      border-radius: 4px;
+      font-size: 1rem;
+      resize: vertical;
+    }
+
+    .contact button {
+      background: #f58634;
+      color: #ffffff;
+      padding: 12px;
+      border: none;
+      border-radius: 4px;
+      font-size: 1.2rem;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    .contact button:hover {
+      background: #d96c24;
+    }
+
+    /* Footer */
+    footer {
+      background: #333333;
+      color: #ffffff;
+      text-align: center;
+      padding: 20px 10px;
+      font-size: 0.9rem;
+    }
+    footer p {
+      margin: 5px 0;
+    }
+
+    /* Responsive tweaks */
+    @media (max-width: 768px) {
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      nav ul {
+        gap: 10px;
+      }
+      .about {
+        flex-direction: column;
+        text-align: left;
+      }
+      .about .image {
+        order: -1;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header with logo and navigation -->
+  <header>
+    <div class="logo">
+      <img src="logo_rutahub.png" alt="Logo de RutaHub">
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#que-hacemos">Qué hacemos</a></li>
+        <li><a href="#sobre-nosotros">Sobre nosotros</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero banner -->
+  <section class="hero">
+    <img src="logo_rutahub.png" alt="RutaHub logo en sección de cabecera">
+    <h1>Tecnología que mueve tu carga</h1>
+    <p>Optimizamos rutas, reducimos costos y transformamos la logística.</p>
+  </section>
+
+  <!-- What we do section -->
+  <section id="que-hacemos">
+    <h2 class="section-title">Qué hacemos</h2>
+    <p style="max-width: 800px; margin: 0 auto; text-align: center;">
+      En RutaHub ofrecemos una plataforma digital que conecta a cargadores y transportistas y utiliza tecnología avanzada para optimizar rutas, mejorar tiempos de entrega y reducir costos, siguiendo los principios de la optimización de rutas que buscan planificar el trayecto más eficiente y reducir costos, tiempos de entrega y consumo de combustible.
+    </p>
+    <div class="features">
+      <div class="feature">
+        <h3>Optimización de rutas</h3>
+        <p>Utilizamos algoritmos de inteligencia artificial y análisis de datos para planificar trayectos eficientes, adaptando rutas en función de la distancia, el tráfico y las restricciones. Con esto, reducimos costos de combustible y tiempos de entrega.</p>
+      </div>
+      <div class="feature">
+        <h3>Seguimiento en tiempo real</h3>
+        <p>Integramos sensores IoT y sistemas de geolocalización para monitorizar el estado de los vehículos en todo momento, mejorando la visibilidad y la seguridad del transporte.</p>
+      </div>
+      <div class="feature">
+        <h3>Gestión centralizada</h3>
+        <p>Centralizamos la planificación, ejecución y monitoreo de rutas en un único sistema de gestión de transporte (TMS), simplificando la logística y mejorando la toma de decisiones.</p>
+      </div>
+      <div class="feature">
+        <h3>Impacto sostenible</h3>
+        <p>Al optimizar rutas y reducir los trayectos, contribuimos a disminuir la huella de carbono, logrando mayor eficiencia y mejorando la experiencia del cliente.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About us section -->
+  <section id="sobre-nosotros" class="about">
+    <div class="text">
+      <h2>Sobre nosotros</h2>
+      <p>
+        La historia de RutaHub se escribe a través de sus cuatro fundadores: <strong>Agustín Maritano</strong>, <strong>José Panero</strong>, <strong>Hernan Amil</strong> y <strong>Marcelo Taborda</strong>. Agustín y José son primos, mientras que Hernan y Marcelo son amigos de la facultad junto a Agustín; José se integró al proyecto gracias a ese vínculo familiar. Su amistad y experiencia compartida los llevó a unir fuerzas para transformar la logística en Argentina y la región.
+      </p>
+      <p>
+        Detectamos que menos del 30&nbsp;% de la gestión logística está digitalizada. Muchas pymes de transporte aún dependen de WhatsApp o llamadas telefónicas para conseguir cargas y clientes, lo que genera viajes vacíos, tiempos muertos y costos elevados. Ese modelo informal limita el crecimiento de las empresas y reduce su competitividad.
+      </p>
+      <p>
+        Fundamos RutaHub para digitalizar las operaciones de transporte de cargas medianas y pesadas. Nuestro objetivo es reducir los viajes vacíos, agilizar costos y optimizar las rutas y las entregas de cargas como piedras, pinturas, maderas, maquinaria y otros materiales industriales. Buscamos que todo se gestione a través de nuestra plataforma, eliminando intermediarios y mejorando la transparencia.
+      </p>
+      <p>
+        A diferencia de los servicios de retail o comercio electrónico, que ya cuentan con operadores especializados como Andreani, RutaHub se concentra en cargas de media y larga distancia. Queremos ayudar a que las pymes digitalicen sus procesos y administren cada operación de principio a fin en un solo lugar, impulsando así la eficiencia y la innovación en el sector.
+      </p>
+    </div>
+  </section>
+
+  <!-- Contact section -->
+  <section id="contacto" class="contact">
+    <h2 class="section-title">Contáctanos</h2>
+    <p style="max-width: 700px; margin: 0 auto; text-align: center;">
+      ¿Tienes preguntas, quieres saber más o deseas unirte a nuestra red de transporte? Escríbenos a través del formulario y nos pondremos en contacto contigo.
+    </p>
+    <form>
+      <label for="nombre">Nombre:</label>
+      <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+      <label for="email">Correo electrónico:</label>
+      <input type="email" id="email" name="email" placeholder="tucorreo@ejemplo.com" required>
+      <label for="mensaje">Mensaje:</label>
+      <textarea id="mensaje" name="mensaje" rows="5" placeholder="Cuéntanos en qué podemos ayudarte" required></textarea>
+      <button type="submit">Enviar mensaje</button>
+    </form>
+    <div style="text-align: center; margin-top: 20px;">
+      <p>
+        También puedes escribirnos a
+        <a href="mailto:contacto@rutahub.com" style="color: #f58634; font-weight: bold;">contacto@rutahub.com</a>
+        o llamarnos al
+        <a href="tel:+5493511234567" style="color: #f58634; font-weight: bold;">+54&nbsp;9&nbsp;351&nbsp;123&nbsp;4567</a>.
+      </p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 RutaHub. Todos los derechos reservados.</p>
+    <p>
+      Trabajamos cada día para reducir costos, mejorar los tiempos de entrega y minimizar la huella de carbono en el transporte de carga.
+    </p>
+  </footer>
+</body>
+</html>
